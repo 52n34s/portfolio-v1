@@ -19,7 +19,7 @@ export const CONTACT_USPS = [
 ] as const;
 
 export const CONTACT_SOCIAL_LINKS = [
-  { label: "Instagram", href: "https://www.instagram.com/steffenletsdoit/" },
+  { label: "Instagram", href: "https://www.instagram.com/steffendoesthings/" },
   { label: "ErdiBuilds", href: "https://erdibuilds.app/d/steffen" },
   { label: "Email", href: "mailto:steffen@52n34s.com" },
 ] as const;
