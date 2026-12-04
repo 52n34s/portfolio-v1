@@ -7,6 +7,7 @@ const nextConfig: NextConfig = {
     localPatterns: [
       { pathname: "/**", search: "" },
       { pathname: "/brand-2026/app-logo-findmystack-2026.png", search: "?v=2" },
+      { pathname: "/brand-2026/app-logo-spicecut-2026.png", search: "?v=2" },
     ],
   },
 };

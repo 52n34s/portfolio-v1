@@ -36,7 +36,7 @@ export default function KolibiVisual() {
         <img
           src="/brand-2026/app-logo-kolibi-2026.png"
           alt=""
-          className="absolute bottom-7 left-6 h-[78px] w-[78px] -rotate-[6deg] rounded-[20px] shadow-[3px_6px_14px_rgba(0,0,0,0.3)]"
+          className="pointer-events-none absolute -right-10 -top-8 h-[250px] w-[250px] rotate-[10deg] rounded-[56px] opacity-[0.13]"
         />
 
         <div className="absolute bottom-6 right-6 w-[250px] rotate-[1.5deg] rounded-[18px] rounded-tl-[4px] bg-white px-4 py-3.5 shadow-[4px_8px_18px_rgba(0,0,0,0.25)]">

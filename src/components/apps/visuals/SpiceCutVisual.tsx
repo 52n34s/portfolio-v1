@@ -29,7 +29,7 @@ export default function SpiceCutVisual() {
         <img
           src="/brand-2026/app-logo-spicecut-2026.png?v=2"
           alt=""
-          className="absolute bottom-6 left-6 h-[66px] w-[66px] -rotate-[5deg] rounded-[16px] shadow-[0_0_24px_rgba(255,46,147,0.45)]"
+          className="pointer-events-none absolute -right-10 -top-8 h-[250px] w-[250px] rotate-[10deg] rounded-[56px] opacity-[0.13]"
         />
 
         {/* Timeline of raw clips, cut points in pink. */}

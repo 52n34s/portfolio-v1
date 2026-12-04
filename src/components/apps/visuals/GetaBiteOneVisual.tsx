@@ -14,7 +14,7 @@ export default function GetaBiteOneVisual() {
         <img
           src="/logos/getabite-1-mark.png"
           alt=""
-          className="absolute left-3 bottom-4 h-[112px] w-auto -rotate-[6deg]"
+          className="pointer-events-none absolute -right-8 -top-6 h-[250px] w-auto rotate-[10deg] opacity-[0.13]"
         />
 
         <div className="absolute bottom-6 right-6 w-[230px] rotate-[1.5deg] overflow-hidden rounded-[14px] bg-white shadow-[0_10px_24px_rgba(17,17,17,0.15)]">

@@ -22,7 +22,7 @@ export default function OrivelaVisual() {
         <img
           src="/app-logo-orivela.jpg"
           alt=""
-          className="absolute bottom-6 right-6 h-[76px] w-[76px] -rotate-[6deg] rounded-[20px] shadow-[0_8px_22px_rgba(167,139,250,0.35)]"
+          className="pointer-events-none absolute -right-10 -top-8 h-[250px] w-[250px] rotate-[10deg] rounded-[56px] opacity-[0.13]"
         />
 
         <div className="absolute left-6 top-[34px] w-[232px]">

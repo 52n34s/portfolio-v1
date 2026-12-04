@@ -22,7 +22,7 @@ export default function ErdiBuildsVisual() {
         <img
           src="/brand-2026/app-logo-erdibuilds-2026.png"
           alt=""
-          className="absolute bottom-6 left-6 h-[64px] w-[64px] -rotate-[6deg] rounded-[16px] shadow-[3px_6px_14px_rgba(0,0,0,0.3)]"
+          className="pointer-events-none absolute -right-10 -top-8 h-[250px] w-[250px] rotate-[10deg] rounded-[56px] opacity-[0.13]"
         />
 
         <div className="absolute left-6 top-[30px] flex w-[232px] -rotate-[1.5deg] items-center gap-3 rounded-[18px] bg-white px-4 py-3.5 shadow-[0_10px_24px_rgba(0,0,0,0.25)]">
