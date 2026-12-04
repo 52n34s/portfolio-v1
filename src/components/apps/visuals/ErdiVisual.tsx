@@ -23,7 +23,7 @@ export default function ErdiVisual() {
         <img
           src="/erdi-icon.svg"
           alt=""
-          className="pointer-events-none absolute right-8 top-5 h-[180px] w-[180px] rotate-[8deg] rounded-[42px] opacity-[0.09]"
+          className="pointer-events-none absolute right-8 top-5 h-[180px] w-[180px] rotate-[8deg] rounded-[42px] opacity-[0.06]"
         />
         <img
           src="/brand-2026/wordmark-erdi-2026.svg"
