@@ -151,10 +151,10 @@ export const APP_SECTIONS: AppSection[] = [
       {
         slug: "spicecut",
         name: "SpiceCut",
-        platform: "WEB",
+        platform: "WEB · IOS",
         hook: "You film. SpiceCut cuts the reel that brings people in.",
         theme: { surface: "#0A0A0E", ink: "#F5F5F7", muted: "rgba(245,245,247,0.6)", accent: "#FF2E93", onAccent: "#FFFFFF", hookFont: "sans", hookWeight: 800 },
-        body: "Film your dishes, your salon or your day on your phone and upload the clips. SpiceCut picks the best moments, adds music, text and stickers and hands you a finished 9:16 reel, ready for Instagram and TikTok. You can plan when it goes out, and the editor is there if you want to change something yourself.",
+        body: "Film your dishes, your salon or your day on your phone and upload the clips. SpiceCut picks the best moments, adds music, text and stickers and hands you a finished 9:16 reel, ready for Instagram and TikTok. You can plan when it goes out, and the editor is there if you want to change something yourself. The iOS app is in review with Apple and coming soon.",
         href: "https://spicecut.app",
         logo: "/brand-2026/app-logo-spicecut-2026.png",
         visual: "spicecut",

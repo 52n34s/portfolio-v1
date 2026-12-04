@@ -120,7 +120,7 @@ export const CHALLENGE_APPS: ChallengeApp[] = [
     name: "SpiceCut",
     description:
       "Upload a video and get a finished reel back, ready for Instagram and TikTok.",
-    platform: "WEB",
+    platform: "WEB · IOS",
     logo: "/brand-2026/app-logo-spicecut-2026.png",
     href: "https://spicecut.app",
     color: "#FF2E93",
