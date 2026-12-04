@@ -63,7 +63,7 @@ export default function SpiceCutVisual() {
             className="absolute left-3 right-3 top-[38%] text-center text-[17px] font-extrabold uppercase leading-[1.05] text-white"
             style={{ textShadow: "0 2px 8px rgba(0,0,0,0.4)" }}
           >
-            Fresh
+            Active
             <br />
             today
           </p>
