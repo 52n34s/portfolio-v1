@@ -18,6 +18,11 @@ export default function GetaBiteVisual() {
       </svg>
 
       <div aria-hidden="true">
+        <img
+          src="/icon-getabite.png"
+          alt=""
+          className="pointer-events-none absolute -right-10 -top-8 h-[250px] w-[250px] rotate-[10deg] rounded-[56px] opacity-[0.13]"
+        />
         <p className="absolute left-6 top-5 -rotate-2 text-[18px]" style={{ ...hand, color: RASPBERRY }}>
           Vegan, two streets away.
         </p>

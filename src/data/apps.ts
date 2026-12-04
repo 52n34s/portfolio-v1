@@ -131,8 +131,8 @@ export const APP_SECTIONS: AppSection[] = [
       {
         slug: "erdibuilds",
         name: "ErdiBuilds",
-        platform: "WEB",
-        hook: "Get matched with the right developer.",
+        platform: "WEB · IOS",
+        hook: "Hire the right developer.",
         theme: { surface: "#F1EFFE", ink: "#17133A", muted: "rgba(23,19,58,0.55)", accent: "#5B4CF0", onAccent: "#FFFFFF", hookFont: "sans", hookWeight: 700 },
         body: "Your idea, live and in people's hands. Pick from verified developers who have already built something like yours. You pay one milestone at a time, and the money is held until you approve the work.",
         href: "https://erdibuilds.app",
@@ -152,11 +152,11 @@ export const APP_SECTIONS: AppSection[] = [
         slug: "spicecut",
         name: "SpiceCut",
         platform: "WEB · IOS",
-        hook: "You film. SpiceCut cuts the reel that brings people in.",
+        hook: "Post every day without ever editing or posting.",
         theme: { surface: "#0A0A0E", ink: "#F5F5F7", muted: "rgba(245,245,247,0.6)", accent: "#FF2E93", onAccent: "#FFFFFF", hookFont: "sans", hookWeight: 800 },
         body: "Film your dishes, your salon or your day on your phone and upload the clips. SpiceCut picks the best moments, adds music, text and stickers and hands you a finished 9:16 reel, ready for Instagram and TikTok. You can plan when it goes out, and the editor is there if you want to change something yourself. The iOS app is in review with Apple and coming soon.",
         href: "https://spicecut.app",
-        logo: "/brand-2026/app-logo-spicecut-2026.png",
+        logo: "/brand-2026/app-logo-spicecut-2026.png?v=2",
         visual: "spicecut",
       },
     ],
@@ -212,7 +212,7 @@ export const APP_SECTIONS: AppSection[] = [
       {
         slug: "getabite",
         name: "GetaBite 2.0",
-        platform: "Web",
+        platform: "WEB · IOS",
         hook: "See the vegan dishes near you before you go out.",
         theme: { surface: "#FFF0F3", ink: "#2A1018", muted: "rgba(42,16,24,0.55)", accent: "#D6336C", onAccent: "#FFFFFF", hookFont: "sans", hookWeight: 700 },
         body: "GetaBite mapped vegan and vegetarian places together with the dishes they actually served, built from menus people photographed on the spot. The scanner covered the supermarket shelf for the rest of the week.",
@@ -276,7 +276,10 @@ export function isClosed(app: { status?: "live" | "closed" }) {
 
 /** Home grid, dock and /apps order: live apps in APP_SECTIONS order, then the
  *  closed ones (Peeranimo, GetaBite 2.0, Applento, GetaBite 1.0, THE). */
+const FOCUS_ORDER: AppSlug[] = ["carpincho", "spicecut", "erdibuilds"];
+
 export const APPS: AppEntry[] = [
-  ...ALL_APPS.filter((app) => !isClosed(app)),
+  ...FOCUS_ORDER.map((slug) => ALL_APPS.find((app) => app.slug === slug)!),
+  ...ALL_APPS.filter((app) => !isClosed(app) && !FOCUS_ORDER.includes(app.slug)),
   ...ALL_APPS.filter(isClosed),
 ];

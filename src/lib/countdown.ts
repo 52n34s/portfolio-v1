@@ -86,7 +86,7 @@ export const CHALLENGE_APPS: ChallengeApp[] = [
     id: "getabite",
     name: "GetaBite 2.0",
     description: "Know what you'll order before you leave the house.",
-    platform: "WEB",
+    platform: "WEB · IOS",
     logo: "/icon-getabite.png",
     href: null,
     status: "closed",
@@ -109,7 +109,7 @@ export const CHALLENGE_APPS: ChallengeApp[] = [
     name: "ErdiBuilds",
     description:
       "Verified developers who have built something like your idea, paid one approved milestone at a time.",
-    platform: "WEB",
+    platform: "WEB · IOS",
     logo: "/brand-2026/app-logo-erdibuilds-2026.png",
     href: "https://erdibuilds.app",
     color: "#5B4CF0",
@@ -121,7 +121,7 @@ export const CHALLENGE_APPS: ChallengeApp[] = [
     description:
       "Upload a video and get a finished reel back, ready for Instagram and TikTok.",
     platform: "WEB · IOS",
-    logo: "/brand-2026/app-logo-spicecut-2026.png",
+    logo: "/brand-2026/app-logo-spicecut-2026.png?v=2",
     href: "https://spicecut.app",
     color: "#FF2E93",
   },

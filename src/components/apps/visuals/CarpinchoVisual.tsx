@@ -20,7 +20,7 @@ export default function CarpinchoVisual() {
         <img
           src="/brand-2026/app-logo-carpincho-2026.png"
           alt=""
-          className="absolute bottom-6 left-6 h-[80px] w-[80px] -rotate-[8deg] rounded-[22px] shadow-[3px_6px_14px_rgba(26,26,26,0.25)]"
+          className="pointer-events-none absolute -right-10 -top-8 h-[250px] w-[250px] rotate-[10deg] rounded-[56px] opacity-[0.13]"
         />
 
         <div

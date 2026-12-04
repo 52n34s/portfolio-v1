@@ -4,7 +4,7 @@ import Link from "next/link";
 import PageBackground from "@/components/PageBackground";
 import ScrollReveal from "@/components/ScrollReveal";
 import AppIndexList from "@/components/apps/AppIndexList";
-import { APP_SECTIONS, APPS, isClosed } from "@/data/apps";
+import { APPS, isClosed, type AppSlug } from "@/data/apps";
 import { CHALLENGE_APPS, type ChallengeApp } from "@/lib/countdown";
 
 export const metadata: Metadata = {
@@ -27,6 +27,13 @@ export const metadata: Metadata = {
 
 const APP_STORE_CAMPAIGN = "apps-page";
 
+/** Category labels on /apps; apps inside each group follow APPS order. */
+const APP_GROUPS: { label: string; slugs: AppSlug[] }[] = [
+  { label: "MY FOCUS", slugs: ["carpincho", "spicecut", "erdibuilds"] },
+  { label: "MORE APPS", slugs: ["kolibi", "erdi", "orivela"] },
+  { label: "FREE TO START", slugs: ["findmystack"] },
+];
+
 /** Map /apps section slugs onto countdown showcase apps (copy, colour, links). */
 function bySlug(slug: string): ChallengeApp {
   const app = CHALLENGE_APPS.find((a) => a.id === slug);
@@ -48,27 +55,27 @@ export default function AppsPage() {
       {
         "@type": "ListItem",
         position: 2,
-        item: { "@id": "https://steffendoesthings.com/#kolibi" },
+        item: { "@id": "https://steffendoesthings.com/#spicecut" },
       },
       {
         "@type": "ListItem",
         position: 3,
-        item: { "@id": "https://steffendoesthings.com/#erdi" },
-      },
-      {
-        "@type": "ListItem",
-        position: 4,
         item: { "@id": "https://steffendoesthings.com/#erdibuilds" },
       },
       {
         "@type": "ListItem",
+        position: 4,
+        item: { "@id": "https://steffendoesthings.com/#kolibi" },
+      },
+      {
+        "@type": "ListItem",
         position: 5,
-        item: { "@id": "https://steffendoesthings.com/#orivela" },
+        item: { "@id": "https://steffendoesthings.com/#erdi" },
       },
       {
         "@type": "ListItem",
         position: 6,
-        item: { "@id": "https://steffendoesthings.com/#spicecut" },
+        item: { "@id": "https://steffendoesthings.com/#orivela" },
       },
     ],
   };
@@ -123,11 +130,11 @@ export default function AppsPage() {
               closed ones follow at the end, as one unlabeled group in APPS order. */}
           <AppIndexList
             groups={[
-              ...APP_SECTIONS.map((section) => ({
-                label: section.eyebrow,
-                apps: section.apps
-                  .filter((entry) => !isClosed(entry))
-                  .map((entry) => bySlug(entry.slug)),
+              ...APP_GROUPS.map((group) => ({
+                label: group.label,
+                apps: APPS.filter(
+                  (entry) => !isClosed(entry) && group.slugs.includes(entry.slug),
+                ).map((entry) => bySlug(entry.slug)),
               })).filter((group) => group.apps.length > 0),
               { apps: APPS.filter(isClosed).map((entry) => bySlug(entry.slug)) },
             ]}

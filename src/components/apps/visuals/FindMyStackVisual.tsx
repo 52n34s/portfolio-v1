@@ -33,7 +33,7 @@ export default function FindMyStackVisual() {
         <img
           src="/brand-2026/app-logo-findmystack-2026.png?v=2"
           alt=""
-          className="absolute bottom-6 left-6 h-[66px] w-[66px] rounded-[16px] shadow-[0_0_24px_rgba(61,111,224,0.6)]"
+          className="pointer-events-none absolute -right-10 -top-8 h-[250px] w-[250px] rotate-[10deg] rounded-[56px] opacity-[0.13]"
         />
 
         <div className="absolute bottom-5 right-6 flex w-[220px] flex-col gap-2">

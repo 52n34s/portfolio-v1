@@ -21,6 +21,11 @@ export default function ErdiVisual() {
 
       <div aria-hidden="true">
         <img
+          src="/erdi-icon.svg"
+          alt=""
+          className="pointer-events-none absolute -right-10 -top-8 h-[250px] w-[250px] rotate-[10deg] rounded-[56px] opacity-[0.13]"
+        />
+        <img
           src="/brand-2026/wordmark-erdi-2026.svg"
           alt=""
           className="absolute left-6 top-5 h-[46px] w-auto -rotate-[3deg]"

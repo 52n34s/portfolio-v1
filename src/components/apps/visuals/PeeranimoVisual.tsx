@@ -18,7 +18,7 @@ export default function PeeranimoVisual() {
         <img
           src="/app-logo-peeranimo.webp"
           alt=""
-          className="absolute bottom-6 left-6 h-[64px] w-[64px] -rotate-[6deg] rounded-[16px] shadow-[3px_6px_14px_rgba(30,26,61,0.2)]"
+          className="pointer-events-none absolute -right-10 -top-8 h-[250px] w-[250px] rotate-[10deg] rounded-[56px] opacity-[0.13]"
         />
 
         <p className="absolute left-6 top-5 -rotate-2 text-[18px]" style={{ ...hand, color: LILAC }}>
