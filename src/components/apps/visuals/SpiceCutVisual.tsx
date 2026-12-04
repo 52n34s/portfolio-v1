@@ -29,7 +29,7 @@ export default function SpiceCutVisual() {
         <img
           src="/brand-2026/app-logo-spicecut-2026.png?v=2"
           alt=""
-          className="pointer-events-none absolute -right-10 -top-8 h-[250px] w-[250px] rotate-[10deg] rounded-[56px] opacity-[0.13]"
+          className="pointer-events-none absolute -bottom-8 -left-6 h-[230px] w-[230px] -rotate-[8deg] rounded-[52px] opacity-[0.16]"
         />
 
         {/* Timeline of raw clips, cut points in pink. */}
@@ -63,7 +63,7 @@ export default function SpiceCutVisual() {
             className="absolute left-3 right-3 top-[38%] text-center text-[17px] font-extrabold uppercase leading-[1.05] text-white"
             style={{ textShadow: "0 2px 8px rgba(0,0,0,0.4)" }}
           >
-            Fresh
+            Active
             <br />
             today
           </p>

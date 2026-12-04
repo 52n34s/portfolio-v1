@@ -15,7 +15,7 @@ export default function ApplentoVisual() {
         <img
           src="/logos/applento-mark.png"
           alt=""
-          className="pointer-events-none absolute -right-8 -top-6 h-[250px] w-auto rotate-[10deg] opacity-[0.13]"
+          className="pointer-events-none absolute -bottom-6 -left-4 h-[190px] w-auto -rotate-[8deg] opacity-[0.16]"
         />
 
         <div className="absolute left-6 top-6 w-[200px] -rotate-[2deg] rounded-[14px] bg-white/80 px-4 py-2.5 shadow-[0_4px_14px_rgba(26,26,26,0.08)]">
