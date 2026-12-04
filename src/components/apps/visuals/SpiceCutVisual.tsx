@@ -27,7 +27,7 @@ export default function SpiceCutVisual() {
         </p>
 
         <img
-          src="/brand-2026/app-logo-spicecut-2026.png"
+          src="/brand-2026/app-logo-spicecut-2026.png?v=2"
           alt=""
           className="absolute bottom-6 left-6 h-[66px] w-[66px] -rotate-[5deg] rounded-[16px] shadow-[0_0_24px_rgba(255,46,147,0.45)]"
         />

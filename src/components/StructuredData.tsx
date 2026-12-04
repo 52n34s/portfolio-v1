@@ -148,13 +148,13 @@ export default function StructuredData() {
         publisher: { "@id": "https://steffendoesthings.com/#org" },
       },
       {
-        "@type": "WebApplication",
+        "@type": "SoftwareApplication",
         "@id": "https://steffendoesthings.com/#erdibuilds",
         name: "ErdiBuilds",
         description:
           "A marketplace for apps, SaaS, websites and games. Founders get matched with verified developers who have already built something similar and pay one milestone at a time, released only after they approve the work.",
         applicationCategory: "BusinessApplication",
-        operatingSystem: "Web",
+        operatingSystem: "Web, iOS",
         url: "https://erdibuilds.app",
         author: { "@id": "https://steffendoesthings.com/#steffen" },
         publisher: { "@id": "https://steffendoesthings.com/#org" },
@@ -166,7 +166,7 @@ export default function StructuredData() {
         description:
           "Upload your phone videos and get a finished 9:16 reel with music, text and stickers, ready to share on Instagram and TikTok. Made for restaurants, salons, shops and creators.",
         applicationCategory: "MultimediaApplication",
-        operatingSystem: "Web",
+        operatingSystem: "Web, iOS",
         url: "https://spicecut.app",
         author: { "@id": "https://steffendoesthings.com/#steffen" },
         publisher: { "@id": "https://steffendoesthings.com/#org" },

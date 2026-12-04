@@ -38,9 +38,9 @@ export default function Home() {
         suggests, works as a copilot or runs on autopilot. Every action is
         logged and can be undone, and data stays in the EU and is never used
         to train AI models. Erdi is live with a 14-day free trial. ErdiBuilds,
-        a marketplace on the web, matches founders with verified developers
+        a marketplace on web and iOS, matches founders with verified developers
         who have already built something similar and releases each payment
-        only after the founder approves that milestone. SpiceCut, a web app
+        only after the founder approves that milestone. SpiceCut, a web and iOS app
         for restaurants, salons, shops and creators, turns phone videos into
         finished 9:16 reels with music and text, ready for Instagram and
         TikTok.
