@@ -40,7 +40,7 @@ export default function StructuredData() {
         worksFor: { "@id": "https://steffendoesthings.com/#org" },
         founder: { "@id": "https://steffendoesthings.com/#org" },
         sameAs: [
-          "https://www.instagram.com/steffenletsdoit/",
+          "https://www.instagram.com/steffendoesthings/",
           "https://erdibuilds.app/d/steffen",
           "https://52n34s.app",
         ],
